@@ -4,7 +4,7 @@ document:
   role: PRIMARY_SOURCE
 ---
 
-# courtier-azure-key-vault
+# Azure Key Vault · accès contrôlé
 
 Coffre et liste de références fixés par le déploiement ; service local ou livraison cible.
 

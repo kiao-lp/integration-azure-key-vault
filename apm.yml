@@ -1,7 +1,7 @@
 {
-  "name": "courtier-azure-key-vault",
-  "version": "0.1.0",
-  "description": "Client du courtier HTTP pour azure_key_vault",
+  "name": "managed-azure-key-vault",
+  "version": "0.2.0",
+  "description": "Azure Key Vault · accès contrôlé. Client du courtier HTTP pour azure_key_vault.",
   "targets": [
     "codex",
     "claude"

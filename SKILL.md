@@ -1,9 +1,9 @@
 ---
-name: courtier-azure-key-vault
+name: managed-azure-key-vault
 description: Utiliser azure_key_vault via le socket M3 pour les opérations accordées au profil.
 ---
 
-# courtier-azure-key-vault
+# Azure Key Vault · accès contrôlé
 
 Depuis la racine de ce skill, appelle le client avec une opération et une ressource JSON.
 
